@@ -1,0 +1,1 @@
+  getchar(); // Consume newline left by scanf
